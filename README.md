@@ -4,7 +4,7 @@
 
 **[Portfolio](https://github.com/CoMMaNDOX07/web3-security-portfolio)** | [LinkedIn](https://www.linkedin.com/in/hamza-nasser-3a35a8246/) | [Telegram](https://t.me/CoMManDOX07) | Discord `commandooo7` | [Code4rena](https://code4rena.com/@CoMMaNDO) | HackenProof `CoMManDOO`
 
-| 14 | 21 | 1 High, 6 Medium | Ethereum Foundation |
+| 14 | 28 | 1 High, 6 Medium | Ethereum Foundation |
 |:---:|:---:|:---:|:---:|
 | rewarded bounties | valid reports on clients, VMs and compilers | [Code4rena](https://code4rena.com/@CoMMaNDO), 8 contests | [bug bounty leaderboard](https://github.com/ethereum/ethereum-org-website/pull/19745) |
 
@@ -19,4 +19,4 @@ Open to protocol security, security research and smart contract audit roles.
 </picture>
 </a>
 
-28 bugs, pinned to the layer where I found them. The write-ups are in my [portfolio](https://github.com/CoMMaNDOX07/web3-security-portfolio), with a note on [how I count](https://github.com/CoMMaNDOX07/web3-security-portfolio/blob/main/DISCLOSURE.md).
+28 of my 35 reports and findings, pinned to the layer where I found them. The write-ups are in my [portfolio](https://github.com/CoMMaNDOX07/web3-security-portfolio), with a note on [how I count](https://github.com/CoMMaNDOX07/web3-security-portfolio/blob/main/DISCLOSURE.md).
